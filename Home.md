@@ -1,1 +1,3 @@
-Welcome to the Assignment-1 wiki!
+1.Jenkins สามารถ Pull code จาก GitHub ได้อย่างไร
+
+
